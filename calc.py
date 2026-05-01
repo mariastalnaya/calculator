@@ -48,9 +48,9 @@ def apply_fn():
             messagebox.showerror("Ошибка", "Корень из отрицательного числа!\nx/10 должно быть >= 0")
             return
 
-        result = math.sqrt(x / 10) * 20
+        """result = math.sqrt(x / 10) * 20
         entry.delete(0, tk.END)
-        entry.insert(0, str(result))
+        entry.insert(0, str(result))"""
 
     except ValueError:
         messagebox.showerror("Ошибка", "Некорректное число!\nИспользуйте точку, например: 23.5")
