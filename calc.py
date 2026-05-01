@@ -51,7 +51,7 @@ def apply_fn():
         result = math.sqrt(x / 10) * 20
         entry.delete(0, tk.END)
         entry.insert(0, str(result))
-
+# допустим добавили обработку ошибок сейчас
     except ValueError:
         messagebox.showerror("Ошибка", "Некорректное число!\nИспользуйте точку, например: 23.5")
     except Exception as e:
